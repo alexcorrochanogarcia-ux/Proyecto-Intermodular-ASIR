@@ -1,1 +1,8 @@
+site_name: Proyecto Intermodular ASIR
 
+theme:
+  name: readthedocs
+
+nav:
+  - Inicio: index.md
+  - Introducción: 01_introduccion.md
